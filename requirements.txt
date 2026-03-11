@@ -1,0 +1,18 @@
+# IronMemory — Core dependencies
+# Install: pip install -r requirements.txt
+
+# ── Core ──────────────────────────────────────────────────────────────────
+chromadb>=0.5.0          # Local vector database (semantic search)
+mem0ai>=0.1.0            # Memory layer with LLM extraction
+google-genai>=1.0.0      # Gemini embeddings (3072-dim) + LLM
+mcp>=1.0.0               # Model Context Protocol (Claude/GPT integration)
+cryptography>=42.0.0     # Fernet AES-128 encryption (vault)
+requests>=2.31.0         # HTTP client (LemonSqueezy license API)
+
+# ── Pro features (optional — pip install ironmemory[pro]) ─────────────────
+# lightrag-hku>=1.0.0    # Knowledge graph (LightRAG)
+# numpy>=1.24.0          # Required by LightRAG
+
+# ── Document extraction (optional) ────────────────────────────────────────
+# pymupdf>=1.24.0        # PDF extraction (best quality)
+# python-docx>=1.1.0     # DOCX extraction
